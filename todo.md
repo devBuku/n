@@ -22,7 +22,8 @@
 - [ ] [Codewise microservices](https://www.youtube.com/watch?v=8qN7rMFsd3g) do this after learning testing (do along with pulse check)
 - [ ] Pulse Check
 - [ ] Redis codecrafters.io (available till 31st december)
-
+- [ ] Harkirat redis and deployment videos (on youtube from cohort)
+- [ ] Sriniously backend playlist
 
 - [ ] Pinterest clone — continue the project with Sarnick from years ago
 - [ ] MERN Real Estate — LamaDev (learn Prisma, deploy)

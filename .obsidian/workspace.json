@@ -36,6 +36,7 @@
             }
           }
         ],
+        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -223,10 +224,10 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "8bf076af9068da46",
+  "active": "e63b0351398ac6ee",
   "lastOpenFiles": [
-    "todo.md",
     "daily/2026-11-29.md",
+    "todo.md",
     "webrtc.md",
     "daily/2026-11-28.md",
     "one_million_request_per_second.md",
