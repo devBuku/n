@@ -122,3 +122,7 @@ Req/Bytes counts sampled once per second.
     - libuv's thread pool (e.g. certain file system and crypto operations).
     - Other external systems (e.g. database servers).
 - Once an operation completes, its callback or continuation is scheduled for execution through the event loop.
+
+- Concurrency: Managing multiple tasks whose execution overlaps in time.
+- Parallelism: Actually executing multiple tasks simultaneously, typically on different CPU cores.
+- One important thing: Worker threads aren't automatically necessary just because you have thousands of HTTP responses. Network i/o is already asynchronous. ==They become useful when response processing itself becomes CPU intensive==

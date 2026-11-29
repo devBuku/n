@@ -2,9 +2,9 @@
 ## Lectures to watch ASAP
 - [ ] Web networking boot.dev (freecodecamp)
 - [ ] Kunal Kushwaha networking (immediately after boot.dev lecture)
-- [ ] Hitesh backend — watch videos before Travarsa interview [[hitesh_backend]]
+
 - [ ] Piyush garg nodejs video also (if possible)
-- [ ] Auth using cookies — Harkirat Singh
+
 - [ ] Recursion Apna college / striver
 - [ ] Math for dsa
 - [ ] ==Hitesh networking==
@@ -12,11 +12,19 @@
 - [ ] DBMS (Codehelp) - once boot.dev course done continue with this
 - [ ] SQL freecodecamp
 
-
-
-## Part 1
-- [ ] Pinterest clone — continue the project with Sarnick from years ago
+# Ongoing
 - [ ] Harkirat Excalidraw — finish this before moving forward 
+- [ ] Hitesh backend — watch videos before Travarsa interview [[hitesh_backend]]
+- [ ] Auth using cookies — Harkirat Singh
+- [ ] Recursion Kunal Kushwaha
+## Part 1
+- [ ] Testing harkirat
+- [ ] [Codewise microservices](https://www.youtube.com/watch?v=8qN7rMFsd3g) do this after learning testing (do along with pulse check)
+- [ ] Pulse Check
+- [ ] Redis codecrafters.io (available till 31st december)
+
+
+- [ ] Pinterest clone — continue the project with Sarnick from years ago
 - [ ] MERN Real Estate — LamaDev (learn Prisma, deploy)
 
 - [ ] MTA

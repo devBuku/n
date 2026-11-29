@@ -1,9 +1,9 @@
 {
   "showViewHeader": false,
   "showRibbon": true,
-  "textFontFamily": "DejaVuSansM Nerd Font,AtkynsonMono Nerd Font",
+  "textFontFamily": "monospace",
   "cssTheme": "",
   "theme": "system",
-  "monospaceFontFamily": "DejaVuSansM Nerd Font Mono,AtkynsonMono Nerd Font Mono",
+  "monospaceFontFamily": "monospace",
   "interfaceFontFamily": ""
 }
