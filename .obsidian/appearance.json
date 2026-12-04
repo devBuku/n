@@ -1,9 +1,9 @@
 {
   "showViewHeader": false,
   "showRibbon": true,
-  "textFontFamily": "monospace",
+  "textFontFamily": "FiraCode Nerd Font",
   "cssTheme": "",
   "theme": "system",
-  "monospaceFontFamily": "monospace",
+  "monospaceFontFamily": "FiraCode Nerd Font Mono",
   "interfaceFontFamily": ""
 }

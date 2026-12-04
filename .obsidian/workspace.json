@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "daily/2026-11-29.md",
-                "mode": "preview",
+                "file": "daily/2026-12-04.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-29"
+              "title": "2026-12-04"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "todo.md",
+                "file": "December_2026_Engineering_Roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "todo"
+              "title": "December_2026_Engineering_Roadmap"
             }
           }
         ],
@@ -115,8 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "61e56a8377c521b5",
@@ -226,8 +225,21 @@
   },
   "active": "e63b0351398ac6ee",
   "lastOpenFiles": [
-    "daily/2026-11-29.md",
+    "daily/2026-12-04.md",
+    "December_2026_Engineering_Roadmap.md",
+    "career_roadmap.md",
     "todo.md",
+    "december.md",
+    "daily/2026-12-03.md",
+    "daily/2026-12-06.md",
+    "sriniously_backend.md",
+    "pix/Pasted image 20261203121043.png",
+    "pix/Pasted image 20261203120519.png",
+    "daily/2026-12-02.md",
+    "testing_cohort.md",
+    "daily/2026-12-01.md",
+    "daily/2026-11-29.md",
+    "daily/2026-11-30.md",
     "webrtc.md",
     "daily/2026-11-28.md",
     "one_million_request_per_second.md",
@@ -242,28 +254,15 @@
     "http_networking.freecodecamp.boot.dev.md",
     "daily/2026-11-23.md",
     "daily/2026-11-22.md",
-    "testing_cohort.md",
-    "call_of_duty.md",
-    "daily/2026-11-21.md",
-    "49.md",
-    "sheriyans_coding_school.hashing.md",
-    "recursion.md",
-    "daily/2026-11-20.md",
     "pix/Pasted image 20261120191906.png",
     "pix/Pasted image 20261120191749.png",
-    "quick_sort.md",
-    "uber.md",
-    "daily/2026-11-19.md",
     "http_networking.freecodecamp.boot.dev.md~",
-    "daily/2026-11-18.md",
     "daily",
     "pix/system_call_workflow.png",
     "pix/macos_bundle.png",
     "pix/container_with_most_water_question.png",
     "pix/binary_exponentiation.png",
     "pix/webrtc_code_diagram_comparison_cohort.png",
-    "pix/jsfiddle_permission_request.png",
-    "pix/Pasted image 20261101195723.png",
     "piyush_garg.system_design",
     "frontendMasters.dsa",
     "leetcode",

@@ -14,16 +14,28 @@
 
 # Ongoing
 - [ ] Harkirat Excalidraw — finish this before moving forward 
+
+# These together
+- [ ] backend cybersecuirity freecodecamp
+- [ ] rate limiting / ddos (harkirat)
+
 - [ ] Hitesh backend — watch videos before Travarsa interview [[hitesh_backend]]
 - [ ] Auth using cookies — Harkirat Singh
-- [ ] Recursion Kunal Kushwaha
-## Part 1
+- [ ] Sheriyans coding school authentication
 - [ ] Testing harkirat
-- [ ] [Codewise microservices](https://www.youtube.com/watch?v=8qN7rMFsd3g) do this after learning testing (do along with pulse check)
+- [ ] Sriniously backend playlist
+
+- [ ] [Codewise microservices](https://www.youtube.com/watch?v=8qN7rMFsd3g) do this after learning testing (==do along with pulse check==)
 - [ ] Pulse Check
 - [ ] Redis codecrafters.io (available till 31st december)
+- [ ] excalidraw completion and deployment
 - [ ] Harkirat redis and deployment videos (on youtube from cohort)
-- [ ] Sriniously backend playlist
+
+- [ ] Recursion Kunal Kushwaha
+## Part 1
+ 
+
+- [ ] Sheriyans coding school ai code reviewer
 
 - [ ] Pinterest clone — continue the project with Sarnick from years ago
 - [ ] MERN Real Estate — LamaDev (learn Prisma, deploy)
@@ -31,7 +43,8 @@
 - [ ] MTA
 - [ ] Uber clone (sheriyans coding school applying the knowledge from hitesh backend and mta)
 
-- [ ] Chess project — combine Harkirat and Sheriyans Coding School versions, polished
+- [ ] Chess project — combine Harkirat and Sheriyans Coding School versions, polished (==after doing pulse check or at least queues from harkirat==)
+- [ ] Codewise ai code reviewer (god level)
 
 
 
