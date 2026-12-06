@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "daily/2026-12-04.md",
+                "file": "daily/2026-12-06.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-04"
+              "title": "2026-12-06"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "December_2026_Engineering_Roadmap.md",
+                "file": "todo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "December_2026_Engineering_Roadmap"
+              "title": "todo"
             }
           }
         ],
-        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -223,12 +222,13 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "e63b0351398ac6ee",
+  "active": "8bf076af9068da46",
   "lastOpenFiles": [
-    "daily/2026-12-04.md",
     "December_2026_Engineering_Roadmap.md",
-    "career_roadmap.md",
     "todo.md",
+    "daily/2026-12-05.md",
+    "daily/2026-12-04.md",
+    "career_roadmap.md",
     "december.md",
     "daily/2026-12-03.md",
     "daily/2026-12-06.md",
@@ -253,7 +253,6 @@
     "pix/Pasted image 20261124114846.png",
     "http_networking.freecodecamp.boot.dev.md",
     "daily/2026-11-23.md",
-    "daily/2026-11-22.md",
     "pix/Pasted image 20261120191906.png",
     "pix/Pasted image 20261120191749.png",
     "http_networking.freecodecamp.boot.dev.md~",

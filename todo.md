@@ -45,6 +45,7 @@
 
 - [ ] Chess project — combine Harkirat and Sheriyans Coding School versions, polished (==after doing pulse check or at least queues from harkirat==)
 - [ ] Codewise ai code reviewer (god level)
+- [ ] vercel clone harkirat video (deploying the github repo on your own machine)
 
 
 

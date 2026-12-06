@@ -21,6 +21,8 @@ Document.
 -   [ ] Complete the Codecrafters Redis challenge before December 31.
 -   [ ] Write project READMEs and architecture documentation.
 -   [ ] Prepare accurate resume descriptions and interview explanations.
+- Portfolio with proper details (please do not skip these)
+
 
 ### P1 --- Important
 
